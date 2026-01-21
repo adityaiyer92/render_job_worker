@@ -1,0 +1,66 @@
+# Credentials and secrets
+credentials.py
+localized_app.py
+.streamlit/secrets.toml
+.env
+aaitdemoharmony-3945571299f1.json
+egnyte_token_cache.json
+test_results.json
+
+# Python
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/
+
+# Generated documents
+*.docx
+*.pdf
+*.csv
+*.ipynb
+output/
+*.json
+
+# Logs
+*.log
+*.md
+
+# Random 
+local_notes.txt
+
+# Test folder and files
+local_tests/source_docs_test/
